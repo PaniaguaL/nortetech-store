@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NorteTech Store | Periféricos y Tecnología</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+  href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+  rel="stylesheet"
+/>
+</head>
+<body>
+  <!-- ENCABEZADO Y NAVEGACIÓN -->
+  <header class="header">
+    <div class="container header-content">
+      <div class="brand">
+        <span class="brand-icon">⚡</span>
+        <div>
+          <h1>NorteTech Store</h1>
+          <p class="tagline">Equipamiento digital de alto rendimiento</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#carrito" class="nav-cart">
+          Carrito (<span id="cart-count">0</span>)
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PRESENTACIÓN DEL NEGOCIO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-content">
+        <h2>Potencia tu espacio de trabajo y gaming</h2>
+        <p>
+          En <strong>NorteTech Store</strong> comercializamos periféricos, audio y accesorios
+          seleccionados para estudiantes, desarrolladores y entusiastas de la tecnología.
+          Aprovecha nuestras promociones automáticas directamente en tu carrito.
+        </p>
+        <a href="#catalogo" class="btn-primary pulse-btn">Explorar Catálogo</a>
+      </div>
+    </section>
+
+    <!-- EXPLICACIÓN DE LAS TRES OFERTAS -->
+    <section id="ofertas" class="offers-section container">
+      <h2>Promociones Activas en Tienda</h2>
+      <p class="section-subtitle">
+        Nuestras tres mecánicas de descuento se calculan automáticamente al agregar productos al carrito:
+      </p>
+      <div class="offers-grid">
+        <article class="offer-card">
+          <span class="badge badge-1">Oferta 1 · 20% OFF</span>
+          <h3>Descuento Directo en Audio</h3>
+          <p>
+            Obtén un <strong>20 % de descuento</strong> directo en productos de la categoría
+            <em>Audio</em> (Audífonos Studio Pro y Bocina Bluetooth).
+          </p>
+        </article>
+        <article class="offer-card">
+          <span class="badge badge-2">Oferta 2 · 2×1</span>
+          <h3>2×1 en Cables y Adaptadores</h3>
+          <p>
+            Por cada par de unidades iguales en productos participantes de
+            <em>Accesorios 2×1</em> (Cable USB-C Trenzado), ¡la segunda unidad es gratis!
+          </p>
+        </article>
+        <article class="offer-card">
+          <span class="badge badge-3">Oferta 3 · -$250 MXN</span>
+          <h3>Bono por Compra Mayor</h3>
+          <p>
+            Si el subtotal de tu compra (antes de descuentos) es igual o superior a
+            <strong>$2,000.00 MXN</strong>, recibes un descuento adicional de <strong>$250.00 MXN</strong>.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO Y CARRITO -->
+    <div class="container main-layout">
+      <!-- CATÁLOGO DE PRODUCTOS -->
+      <section id="catalogo" class="catalog-section">
+        <h2>Catálogo de Productos</h2>
+        <div id="product-grid" class="product-grid">
+          <!-- Renderizado dinámicamente desde app.js -->
+        </div>
+      </section>
+
+      <!-- SECCIÓN DE CARRITO -->
+      <aside id="carrito" class="cart-section">
+        <h2>Tu Carrito de Compras</h2>
+        <div id="cart-items" class="cart-items">
+          <p class="empty-msg">Tu carrito está vacío. Agrega productos del catálogo.</p>
+        </div>
+
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>Subtotal:</span>
+            <span id="subtotal-amount">$0.00 MXN</span>
+          </div>
+
+          <div id="discounts-breakdown" class="discounts-list">
+            <!-- Desglose dinámico de las 3 ofertas -->
+          </div>
+
+          <div class="summary-row total-row">
+            <span>Total Final:</span>
+            <span id="total-amount">$0.00 MXN</span>
+          </div>
+
+          <button id="btn-confirmar" class="btn-confirm" disabled>
+            Confirmar compra
+          </button>
+
+          <div id="status-message" class="status-message" role="alert"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p><strong>NorteTech Store</strong> · Proyecto Integrador de Desarrollo Web</p>
+      <p>Ciudad Juárez, Chihuahua · Simulador de ventas conectado a Telegram Bot API</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
